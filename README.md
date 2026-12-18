@@ -4,7 +4,9 @@
 
 [**Android版をダウンロード（APK・約146 MB）**](https://github.com/nha6ki/Nitaoto-Android/releases/download/v1.0.0/Nitaoto-1.0.0.apk)　·　[リリース一覧](https://github.com/nha6ki/Nitaoto-Android/releases)　·　[Web版](https://nha6ki.github.io/Nitaoto/)　·　[English](#english)
 
-**Android 9以降 · 日本語 / English · オフライン対応**
+**Android 9以降 · 日本語 / English（自動切り替え）· オフライン対応**
+
+表示言語は端末の設定に合わせて自動で切り替わります。端末で日本語を最優先に設定している場合は日本語、それ以外の場合は英語で表示されます。
 
 <p>
   <img src="home.png" width="31%" alt="ホームで録音を始める">
@@ -45,11 +47,13 @@ Web版とAndroid版は、1,530種類・2,594件の収録音と検索の基本方
 
 ## English
 
+**Automatic language selection** — Nitaoto follows your device’s language settings. If Japanese is first in your preferred languages, the app displays Japanese. Otherwise, it displays English.
+
 Record a sound for up to five seconds. Nitaoto searches 2,594 clips across 1,530 sound types and returns up to five matches, one per type. Listen to each match alongside your recording, then compare their waveforms and spectrograms. You can also browse and compare clips without granting microphone access.
 
 The app works offline after installation. It processes microphone audio in memory on your device and never saves or uploads your recording. The recording search normally compares YAMNet features. The listening game scores the overlap in frequency and loudness distributions. Neither score gives the probability of identifying a sound correctly.
 
-On Android 9 or later, open the [release page](https://github.com/nha6ki/Nitaoto-Android/releases/tag/v1.0.0), download **Nitaoto-1.0.0.apk** under Assets and open it to install. Some devices restrict installation from outside app stores. The app supports Japanese and English.
+On Android 9 or later, open the [release page](https://github.com/nha6ki/Nitaoto-Android/releases/tag/v1.0.0), download **Nitaoto-1.0.0.apk** under Assets and open it to install. Some devices restrict installation from outside app stores.
 
 [Privacy policy](PRIVACY.md#english) · [Sound credits and licenses](https://github.com/nha6ki/Nitaoto-Android/releases/download/v1.0.0/Nitaoto-Credits.html) · [Web version](https://nha6ki.github.io/Nitaoto/)
 
