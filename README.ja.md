@@ -32,7 +32,7 @@
 
 録音は端末のメモリ内で処理し、ファイルへの保存や外部への送信は行いません。録音を消す、録り直す、結果画面から別のタブに移るといった操作で破棄します。
 
-[プライバシーポリシー](PRIVACY.md#日本語) · [収録音の出典と利用条件](https://github.com/nha6ki/Nitaoto-Android/releases/download/v1.0.0/Nitaoto-Credits.html) · [技術資料](https://github.com/nha6ki/Nitaoto/blob/main/TECHNICAL.md#日本語) · [方式の比較実験](https://github.com/nha6ki/Nitaoto/blob/main/EVALUATION.md#日本語)
+[プライバシーポリシー](PRIVACY.md#日本語) · [収録音の出典と利用条件](https://github.com/nha6ki/Nitaoto-Android/releases/download/v1.0.0/Nitaoto-Credits.html) · [技術資料](https://github.com/nha6ki/Nitaoto/blob/main/TECHNICAL.ja.md) · [方式の比較実験](https://github.com/nha6ki/Nitaoto/blob/main/EVALUATION.ja.md)
 
 ## 配布情報
 
