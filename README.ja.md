@@ -34,6 +34,8 @@ v1.0.0から更新する場合は、アンインストールせずに新しいAP
 
 録音は端末のメモリ内で処理し、ファイルへの保存や外部への送信は行いません。録音を消す、録り直す、結果画面から別のタブに移るといった操作で破棄します。
 
+探索履歴には「ホーム」と「音の一覧」で最後まで再生した収録音のIDが最大30件残ります。「聴き比べ」での再生は履歴に残りません。履歴の記録をオフにしたり、お気に入りを残したまま履歴を消去したりできます。
+
 [プライバシーポリシー](PRIVACY.md#日本語) · [収録音の出典と利用条件](https://github.com/nha6ki/Nitaoto-Android/releases/download/v1.1.0/Nitaoto-Credits.html) · [技術資料](https://github.com/nha6ki/Nitaoto/blob/main/TECHNICAL.ja.md) · [方式の比較実験](https://github.com/nha6ki/Nitaoto/blob/main/EVALUATION.ja.md)
 
 ## 配布情報

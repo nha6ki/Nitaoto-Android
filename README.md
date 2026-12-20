@@ -40,6 +40,8 @@ All three screens use YAMNet to compare sound features. The score is cosine simi
 
 The app processes microphone audio on your device. It keeps the recording in memory for playback and comparison, without saving it to a file or uploading it. Clearing the recording, recording again, or switching tabs discards the audio.
 
+History stores the IDs of up to 30 catalog clips you played to the end on Home or in Catalog. Playing a clip in Listen does not add it to History. You can turn off history or clear it without losing your favorites.
+
 [Privacy policy](PRIVACY.md#english) · [Recording credits and licenses](https://github.com/nha6ki/Nitaoto-Android/releases/download/v1.1.0/Nitaoto-Credits.html)
 
 ## Release details
