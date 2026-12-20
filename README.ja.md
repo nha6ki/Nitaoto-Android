@@ -9,9 +9,9 @@
 **Android 9以降に対応し、インストール後はオフラインで使えます。** 表示言語は端末の設定に連動します。優先言語の先頭が日本語なら日本語、それ以外なら英語で表示します。
 
 <p align="center">
-  <img src="home.png" width="31%" alt="ホームの録音画面">
-  <img src="listen.png" width="31%" alt="聴き比べでBの音を当てる画面">
-  <img src="catalog.png" width="31%" alt="音の一覧でウクレレを検索した画面">
+  <img src="home.png?v=1.1.0" width="31%" alt="Android版v1.1.0のホームと録音開始ボタン">
+  <img src="listen.png?v=1.1.0" width="31%" alt="聴き比べで類似度91.0点と2つの音のスペクトログラムを表示した画面">
+  <img src="catalog.png?v=1.1.0" width="31%" alt="音の一覧で雨や風などの音をイラスト付きで選べる画面">
 </p>
 
 ## インストール

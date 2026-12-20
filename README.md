@@ -14,7 +14,7 @@ Record a sound for up to five seconds. Nitaoto searches **2,594 clips across 1,5
 
 Nitaoto follows your device’s language preferences automatically. If Japanese is first on the list, the app uses Japanese. Otherwise, it uses English.
 
-[![Home, Listen and Catalog in the English Android interface](https://nha6ki.github.io/images/projects/nitaoto.png)](https://nha6ki.github.io/projects/nitaoto/)
+[![Nitaoto v1.1.0 for Android showing Home, the Listen spectrograms and the illustrated Catalog](https://nha6ki.github.io/images/projects/nitaoto.png?v=1.1.0)](https://nha6ki.github.io/projects/nitaoto/)
 
 ## Installation
 
