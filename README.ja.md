@@ -2,7 +2,7 @@
 
 [English](README.md) · **日本語**
 
-**[Android版をダウンロード](https://github.com/nha6ki/Nitaoto-Android/releases/download/v1.0.0/Nitaoto-1.0.0.apk)**（v1.0.0、約146 MB） · [リリース一覧](https://github.com/nha6ki/Nitaoto-Android/releases) · [Web版を試す](https://nha6ki.github.io/Nitaoto/)
+**[Android版をダウンロード](https://github.com/nha6ki/Nitaoto-Android/releases/download/v1.1.0/Nitaoto-1.1.0.apk)**（v1.1.0、約151 MB） · [出典一覧付きZIP](https://github.com/nha6ki/Nitaoto-Android/releases/download/v1.1.0/Nitaoto-1.1.0.zip)（約120 MB） · [リリース一覧](https://github.com/nha6ki/Nitaoto-Android/releases) · [Web版を試す](https://nha6ki.github.io/Nitaoto/)
 
 身近な音を最長5秒録音すると、**1,530種類・2,594件**の収録音から、似ている音を最大5種類、各1件ずつ提案します。録音と候補を交互に聴いたり、波形やスペクトログラムを見比べたりできます。
 
@@ -16,38 +16,40 @@
 
 ## インストール
 
-[配布ページ](https://github.com/nha6ki/Nitaoto-Android/releases/tag/v1.0.0)の「Assets」から **Nitaoto-1.0.0.apk** をダウンロードし、開きます。インストールの許可を求められた場合は、配布元を確認してください。今回のために変更した許可は、インストール後に元に戻せます。
+[配布ページ](https://github.com/nha6ki/Nitaoto-Android/releases/tag/v1.1.0)の「Assets」から **Nitaoto-1.1.0.apk** をダウンロードし、開きます。インストールの許可を求められた場合は、配布元を確認してください。今回のために変更した許可は、インストール後に元に戻せます。
+
+v1.0.0から更新する場合は、アンインストールせずに新しいAPKを開き、「更新」を選ぶと、お気に入りと履歴を引き継げます。
 
 端末の管理設定によってはインストールできません。試用版と正式版は別アプリのため、お気に入りや履歴は引き継がれません。APKと署名証明書のSHA-256は[配布情報](#配布情報)に掲載しています。
 
 ## 使い方
 
-- **ホーム** — 「録音を始める」でマイクの使用を許可し、0.5〜5秒録音します。「停止して探す」で早めに終了できます。自動で選ばれた区間に目的の音が含まれなければ「全体で探す」をお試しください。
-- **聴き比べ** — AとBを聴いて、Bが何の音か当ててみてください。「Bだけシャッフル」でAを固定したまま別の音と比べられます。
-- **音の一覧** — 名前や分類で収録音を探し、お気に入りに登録できます。「聴き比べ」と「音の一覧」はマイクの許可なしで使えます。
+- **ホーム** — 0.5〜5秒録音すると、まず録音全体で検索します。目立つ音があるときは「目立つ部分で探す」でその区間だけを比較できます。「録音全体に戻す」で元の結果に戻れます。検索に失敗した場合は、同じ録音を試聴・再検索・消去できます。
+- **聴き比べ** — AとBを聴いてから「Bの正体を見る」で音の名前を確認できます。「Bだけシャッフル」でAを固定したまま、似ている上位8種類を一巡できます。ペアの入れ替えや前の組への復元もできます。
+- **音の一覧** — 名前・分類・録音者・録音IDで収録音を探せます。「似た音を探す」で上位3種類の音と比較できます。「聴き比べ」と「音の一覧」はマイクの許可なしで使えます。
 
-録音検索には通常、音響モデルのYAMNetを使います。モデルが使えない場合は「聴き比べ」と同じく音域と強弱の分布を比較します。どちらの点数も音の正体を言い当てる確率ではありません。
+どの画面でも、YAMNetで抽出した音の特徴を比べ、コサイン類似度を100倍した値を小数第1位まで表示します。点数は、二つの音が同じ音源から出た確率を示すものではありません。
 
 ## プライバシーと収録音の出典
 
 録音は端末のメモリ内で処理し、ファイルへの保存や外部への送信は行いません。録音を消す、録り直す、結果画面から別のタブに移るといった操作で破棄します。
 
-[プライバシーポリシー](PRIVACY.md#日本語) · [収録音の出典と利用条件](https://github.com/nha6ki/Nitaoto-Android/releases/download/v1.0.0/Nitaoto-Credits.html) · [技術資料](https://github.com/nha6ki/Nitaoto/blob/main/TECHNICAL.ja.md) · [方式の比較実験](https://github.com/nha6ki/Nitaoto/blob/main/EVALUATION.ja.md)
+[プライバシーポリシー](PRIVACY.md#日本語) · [収録音の出典と利用条件](https://github.com/nha6ki/Nitaoto-Android/releases/download/v1.1.0/Nitaoto-Credits.html) · [技術資料](https://github.com/nha6ki/Nitaoto/blob/main/TECHNICAL.ja.md) · [方式の比較実験](https://github.com/nha6ki/Nitaoto/blob/main/EVALUATION.ja.md)
 
 ## 配布情報
 
-| 項目 | Android版 1.0.0 |
+| 項目 | Android版 1.1.0 |
 | --- | --- |
 | パッケージID | `io.github.nha6ki.nitaoto` |
-| バージョンコード | `32` |
+| バージョンコード | `33` |
 | 対応OS | Android 9（APIレベル28）以降 |
 
-[APKのSHA-256](https://github.com/nha6ki/Nitaoto-Android/releases/download/v1.0.0/Nitaoto-1.0.0.apk.sha256)は配布ファイルの照合に、署名証明書のフィンガープリントは署名に使われた証明書の確認に使います。
+[APKのSHA-256](https://github.com/nha6ki/Nitaoto-Android/releases/download/v1.1.0/SHA256SUMS.txt)は配布ファイルの照合に、署名証明書のフィンガープリントは署名に使われた証明書の確認に使います。
 
 **APKのSHA-256**
 
 ```text
-e9a20ffcad2aaf4e827f0bb374cb8e73401339e99f2e5d30d1453c07369057e5
+475916eca1fa8b76224f4bac9bd5f6c1bbca06ca65021dacc2bc06452b85297f
 ```
 
 **署名証明書のSHA-256**
